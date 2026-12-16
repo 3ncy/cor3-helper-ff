@@ -144,10 +144,6 @@ async function build() {
             ...sharedConfig,
             outdir: undefined,
         };
-        // background.js is a service worker — prepend importScripts for shared libs
-        if (ep.out === 'background') {
-            config.banner = { js: "importScripts('console-logger.js');\nimportScripts('errors.js');\n" };
-        }
         return config;
     });
 
