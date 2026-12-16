@@ -43,7 +43,8 @@ const staticFiles = [
     'src/html/devtools-log-viewer.html',
 
     // Shared libs — loaded via importScripts / content_scripts (src/libs/ → dist/)
-    'src/libs/notepack.min.js',
+    'src/libs/notepack-decode.js',
+    'src/libs/notepack-encode.js',
     'src/libs/msgpack-codec.js',
     'src/libs/console-logger.js',
     'src/libs/errors.js',
