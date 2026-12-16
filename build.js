@@ -25,8 +25,6 @@ const entryPoints = [
     { in: 'src/content/index.js', out: 'content' },
     { in: 'src/content-early/index.js', out: 'content-early' },
     { in: 'src/popup/index.js', out: 'popup' },
-    { in: 'src/devtools-panel/index.js', out: 'devtools-panel' },
-    { in: 'src/devtools-log-viewer/index.js', out: 'devtools-log-viewer' },
 ];
 
 const staticFiles = [
@@ -37,10 +35,6 @@ const staticFiles = [
     // HTML / CSS (src/html/ → dist/)
     'src/html/popup.html',
     'src/html/popup.css',
-    'src/html/devtools.html',
-    'src/html/devtools.js',
-    'src/html/devtools-panel.html',
-    'src/html/devtools-log-viewer.html',
 
     // Shared libs — loaded via importScripts / content_scripts (src/libs/ → dist/)
     'src/libs/notepack-decode.js',
