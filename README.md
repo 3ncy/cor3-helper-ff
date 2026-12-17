@@ -11,7 +11,7 @@ The use of automation tools may be detectable by the site's developers and could
 ## Features
 
 - **Theme Support** — Multiple color themes to match your preference, including an "Original" theme matching the game's native UI colors
-- **Pop-up Window / Panel Support** — Exports the UI to pop-up window or side panel depending on your preference
+- **Pop-up Window** — Exports the UI to a standalone pop-up window
 - **Refresh System** — Either by using "refresh all" button or by clicking "refresh" for each section, it refreshes related data available on the UI
 - **Pinned Timers** — Every timer except "RESTING" timer for mercenaries can be pinned to top of the UI for tracking
 - **Auto Job Refresh** — If the "auto-refresh" checkbox next to pinned job timer is enabled, jobs get automatically refreshed when they reach zero. This gives users more jobs per day by triggering them earlier and giving enough time to finish
@@ -104,7 +104,7 @@ See the parent project https://github.com/Femtoce11/cor3-helper.
 
 | File                       | Description                                                                                                                                                               |
 |----------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| `manifest.json`            | Extension manifest (Manifest V3) — permissions include storage, scripting, activeTab, tabs, alarms, sidePanel                                                             |
+| `manifest.json`            | Extension manifest (Manifest V3) — permissions include storage, scripting, activeTab, tabs, alarms                                                                        |
 | `popup.html`               | Popup UI (HTML + CSS) — includes auto job solver section, debug console, and all toggle UIs                                                                               |
 | `popup.js`                 | Popup logic, rendering, alarm management, auto job solver UI, debug console, live storage update listeners                                                                |
 | `console-logger.js`        | Console interceptor — captures console.log/warn/error in both MAIN world and extension contexts for DevTools log viewing                                                  |

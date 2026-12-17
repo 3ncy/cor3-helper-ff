@@ -293,15 +293,13 @@ body.mode-popout {
     background-attachment: fixed;
 }
 
-/* Multi-column responsive layout for popout/side panel using CSS columns for masonry-like packing */
-body.mode-popout #popoutGrid,
-body.mode-sidepanel #popoutGrid {
+/* Multi-column responsive layout for popout using CSS columns for masonry-like packing */
+body.mode-popout #popoutGrid {
     columns: 300px auto;
     column-gap: 10px;
 }
 
-body.mode-popout .popout-card,
-body.mode-sidepanel .popout-card {
+body.mode-popout .popout-card {
     display: block;
     margin-bottom: 10px;
     background: var(--bg-card);
@@ -316,24 +314,17 @@ body.mode-sidepanel .popout-card {
 }
 
 /* Prevent horizontal scroll when sections expand (e.g. item lists, debug console) */
-body.mode-popout,
-body.mode-sidepanel {
+body.mode-popout {
     overflow-x: hidden;
 }
 
 /* Override section styles inside popout cards to remove redundant borders/padding */
 body.mode-popout .popout-card>.section,
-body.mode-sidepanel .popout-card>.section,
 body.mode-popout .popout-card>.toggles-section,
-body.mode-sidepanel .popout-card>.toggles-section,
 body.mode-popout .popout-card>.auto-jobs-section,
-body.mode-sidepanel .popout-card>.auto-jobs-section,
 body.mode-popout .popout-card>.valuable-section,
-body.mode-sidepanel .popout-card>.valuable-section,
 body.mode-popout .popout-card>.sub-section,
-body.mode-sidepanel .popout-card>.sub-section,
-body.mode-popout .popout-card>.section-header-row,
-body.mode-sidepanel .popout-card>.section-header-row {
+body.mode-popout .popout-card>.section-header-row {
     border: none;
     margin: 0;
     padding: 0;
@@ -341,8 +332,7 @@ body.mode-sidepanel .popout-card>.section-header-row {
 }
 
 /* Remove inline border-top separators inside popout cards */
-body.mode-popout .popout-card>div[style*="border-top"],
-body.mode-sidepanel .popout-card>div[style*="border-top"] {
+body.mode-popout .popout-card>div[style*="border-top"] {
     border-top: none !important;
     margin-top: 0 !important;
     padding-top: 0 !important;
@@ -353,12 +343,7 @@ body.mode-popout .popout-card table,
 body.mode-popout .popout-card textarea,
 body.mode-popout .popout-card pre,
 body.mode-popout .popout-card .debug-console,
-body.mode-popout .popout-card .debug-console-body,
-body.mode-sidepanel .popout-card table,
-body.mode-sidepanel .popout-card textarea,
-body.mode-sidepanel .popout-card pre,
-body.mode-sidepanel .popout-card .debug-console,
-body.mode-sidepanel .popout-card .debug-console-body {
+body.mode-popout .popout-card .debug-console-body {
     max-width: 100%;
     overflow-x: auto;
     box-sizing: border-box;

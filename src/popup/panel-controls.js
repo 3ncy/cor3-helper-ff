@@ -1,16 +1,14 @@
-// --- Pop Out / Side Panel ---
+// --- Pop Out ---
 import { getCor3Tab } from './utils.js';
 
 const statusDiv = document.getElementById('status');
 const popOutBtn = document.getElementById('popOutBtn');
-const sidePanelBtn = document.getElementById('sidePanelBtn');
 
 // Detect if we're running inside a popout window (via ?mode=popout query param)
 (function detectMode() {
     const params = new URLSearchParams(window.location.search);
     const isPopout = params.get('mode') === 'popout';
-    const isSidePanel = params.get('mode') === 'sidepanel';
-    if (!isPopout && !isSidePanel) return;
+    if (!isPopout) return;
     document.body.classList.add(isPopout ? 'mode-popout' : 'mode-sidepanel');
 
     // --- Build popout multi-column grid dynamically ---
@@ -194,18 +192,5 @@ if (popOutBtn) {
             height: 700
         });
         window.close();
-    });
-}
-
-if (sidePanelBtn) {
-    sidePanelBtn.addEventListener('click', async () => {
-        try {
-            const tab = await getCor3Tab();
-            if (!tab) { statusDiv.textContent = 'No cor3.gg tab found.'; return; }
-            await chrome.sidePanel.open({ tabId: tab.id });
-            window.close();
-        } catch (e) {
-            statusDiv.textContent = 'Side panel not supported in this browser.';
-        }
     });
 }
