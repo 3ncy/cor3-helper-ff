@@ -282,6 +282,7 @@ body {
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     background-color: var(--bg-primary);
     color: var(--text);
+    overflow-x: hidden;
 }
 
 /* In popout window let the body fill the available space */
