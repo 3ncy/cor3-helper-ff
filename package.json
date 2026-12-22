@@ -1,6 +1,6 @@
 {
   "name": "cor3-helper",
-  "version": "1.7.0",
+  "version": "1.7.1",
   "private": true,
   "description": "COR3 Helper Chrome Extension",
   "scripts": {

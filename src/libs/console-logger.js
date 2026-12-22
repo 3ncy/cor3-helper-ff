@@ -121,13 +121,9 @@
         var origWarn = console.warn;
         var origError = console.error;
 
-        var _safeApply = (function () {
-            try {
-                return new Function('fn', 'ctx', 'a', 'try{fn.apply(ctx,a)}catch(e){}');
-            } catch (e) {
-                return function (fn, ctx, a) { try { fn.apply(ctx, a); } catch (e) {} };
-            }
-        })();
+        var _safeApply = function (fn, ctx, a) {
+            try { fn.apply(ctx, a); } catch (e) { }
+        };
 
         function intercept(level, origFn) {
             return function () {
